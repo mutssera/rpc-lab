@@ -16,7 +16,7 @@ uvicorn main:app --reload
 
 ## Запуск frontend
 
-В отдельном терминале из каталога `solution/frontend`:
+В отдельном терминале из каталога `frontend`:
 
 ```bash
 npm install
